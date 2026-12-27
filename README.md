@@ -56,24 +56,58 @@ The architecture describes a managed agentic AI platform with:
 │   ├── architecture/
 │   │   └── overview.md
 │   ├── client-appliance-profiles.md
+│   ├── deployment/
+│   │   ├── backup-restore-pattern.md
+│   │   ├── hyperv-blueprint.md
+│   │   ├── linux-vm-baseline.md
+│   │   ├── proxmox-blueprint.md
+│   │   ├── remote-support-access-pattern.md
+│   │   └── vmware-blueprint.md
 │   ├── deployment-patterns.md
+│   ├── diagrams/
+│   │   ├── index.md              (start here)
+│   │   ├── client-appliance-data-flow.md
+│   │   ├── data-flow.mmd
+│   │   ├── deployment-topology.mmd
+│   │   ├── governance-flow.mmd
+│   │   ├── memory-observability-eval-flow.md
+│   │   ├── security-boundaries.mmd
+│   │   └── system-architecture.mmd
+│   ├── evaluation/
+│   │   └── promptfoo-baseline.md
+│   ├── executive-summary.md
 │   ├── memory-observability-evals.md
+│   ├── observability/
+│   │   └── langfuse-litellm-blueprint.md
 │   ├── roadmap.md
-│   └── security-and-governance.md
+│   ├── security-and-governance.md
+│   └── service-descriptions/
+│       └── managed-ai-appliance.md
 └── templates/
     ├── approval-gate.md
+    ├── case-studies/
+    │   ├── README.md
+    │   ├── agentic-workflow.md
+    │   ├── client-appliance-deployment.md
+    │   ├── content-operations.md
+    │   ├── managed-jump-box.md
+    │   └── support-desk-copilot.md
     ├── client-discovery-checklist.md
     └── deployment-checklist.md
 ```
 
 ## Recommended reading order
 
-1. [Architecture overview](docs/architecture/overview.md)
-2. [Security and governance model](docs/security-and-governance.md)
-3. [Memory, observability and evaluation](docs/memory-observability-evals.md)
-4. [Deployment patterns](docs/deployment-patterns.md)
-5. [Client appliance profiles](docs/client-appliance-profiles.md)
-6. [Roadmap](docs/roadmap.md)
+1. [Executive summary](docs/executive-summary.md) — short overview for directors and owners
+2. [Architecture diagrams](docs/diagrams/index.md) — the platform in pictures
+3. [Architecture overview](docs/architecture/overview.md)
+4. [Security and governance model](docs/security-and-governance.md)
+5. [Memory, observability and evaluation](docs/memory-observability-evals.md)
+6. [Langfuse and LiteLLM blueprint](docs/observability/langfuse-litellm-blueprint.md) — example configuration, not yet run
+7. [Deployment patterns](docs/deployment-patterns.md)
+8. [Client appliance profiles](docs/client-appliance-profiles.md)
+9. [Managed AI appliance service description](docs/service-descriptions/managed-ai-appliance.md)
+10. [Roadmap](docs/roadmap.md)
 
 ## Non-goals
 

@@ -1,0 +1,30 @@
+stateDiagram-v2
+    [*] --> Idle: System Ready
+
+    Idle --> RequestReceived: User Submits Task
+    RequestReceived --> AuthCheck: Check Identity and Session
+
+    AuthCheck --> PolicyEval: Session Valid
+    AuthCheck --> Rejected: Session Invalid
+
+    PolicyEval --> ModelCall: No Tool Needed
+    PolicyEval --> ReadOnlyExecute: Read-Only Tool Allowed
+    PolicyEval --> ApprovalPending: Mutating Tool Requested
+    PolicyEval --> Rejected: Tool Blocked by Policy
+
+    ApprovalPending --> MutatingExecute: Operator Approves
+    ApprovalPending --> Rejected: Operator Denies
+
+    ModelCall --> LogTrace
+    ReadOnlyExecute --> LogTrace
+    MutatingExecute --> LogTrace
+    Rejected --> LogTrace
+
+    LogTrace --> MemoryClassify: Content May Be Worth Keeping
+    LogTrace --> ResponseReady: Nothing to Remember
+    MemoryClassify --> MemoryWrite: Durable Fact / Procedure / Failure Mode
+    MemoryClassify --> MemorySkip: Ephemeral / Secret / Chat
+    MemoryWrite --> ResponseReady
+    MemorySkip --> ResponseReady
+
+    ResponseReady --> Idle: Return Result and Trace Reference
