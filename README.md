@@ -81,6 +81,13 @@ The architecture describes a managed agentic AI platform with:
 │   └── security-and-governance.md
 └── templates/
     ├── approval-gate.md
+    ├── case-studies/
+    │   ├── README.md
+    │   ├── agentic-workflow.md
+    │   ├── client-appliance-deployment.md
+    │   ├── content-operations.md
+    │   ├── managed-jump-box.md
+    │   └── support-desk-copilot.md
     ├── client-discovery-checklist.md
     └── deployment-checklist.md
 ```
