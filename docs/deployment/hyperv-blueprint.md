@@ -46,7 +46,7 @@ This blueprint describes a repeatable pattern for deploying the Hermes Enterpris
 
 ## Support access model
 
-- Enable ** PowerShell Remoting** or **WinRM** over HTTPS with client-approved certificates.
+- Enable **PowerShell Remoting** or **WinRM** over HTTPS with client-approved certificates.
 - Restrict Remote Desktop to named support accounts only.
 - Use a **jump-host** or **VPN** — do not expose RDP directly to the internet.
 - Log all remote support sessions and retain logs per the client’s retention policy.
