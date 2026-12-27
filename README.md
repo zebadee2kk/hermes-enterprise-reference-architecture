@@ -78,7 +78,9 @@ The architecture describes a managed agentic AI platform with:
 │   ├── observability/
 │   │   └── langfuse-litellm-blueprint.md
 │   ├── roadmap.md
-│   └── security-and-governance.md
+│   ├── security-and-governance.md
+│   └── service-descriptions/
+│       └── managed-ai-appliance.md
 └── templates/
     ├── approval-gate.md
     ├── case-studies/
@@ -102,7 +104,8 @@ The architecture describes a managed agentic AI platform with:
 6. [Langfuse and LiteLLM blueprint](docs/observability/langfuse-litellm-blueprint.md) — example configuration, not yet run
 7. [Deployment patterns](docs/deployment-patterns.md)
 8. [Client appliance profiles](docs/client-appliance-profiles.md)
-9. [Roadmap](docs/roadmap.md)
+9. [Managed AI appliance service description](docs/service-descriptions/managed-ai-appliance.md)
+10. [Roadmap](docs/roadmap.md)
 
 ## Non-goals
 
