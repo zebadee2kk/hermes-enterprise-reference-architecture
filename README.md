@@ -56,7 +56,24 @@ The architecture describes a managed agentic AI platform with:
 │   ├── architecture/
 │   │   └── overview.md
 │   ├── client-appliance-profiles.md
+│   ├── deployment/
+│   │   ├── backup-restore-pattern.md
+│   │   ├── hyperv-blueprint.md
+│   │   ├── linux-vm-baseline.md
+│   │   ├── proxmox-blueprint.md
+│   │   ├── remote-support-access-pattern.md
+│   │   └── vmware-blueprint.md
 │   ├── deployment-patterns.md
+│   ├── diagrams/
+│   │   ├── index.md              (all diagrams on one page)
+│   │   ├── data-flow.mmd
+│   │   ├── deployment-topology.mmd
+│   │   ├── governance-flow.mmd
+│   │   ├── security-boundaries.mmd
+│   │   └── system-architecture.mmd
+│   ├── evaluation/
+│   │   └── promptfoo-baseline.md
+│   ├── executive-summary.md
 │   ├── memory-observability-evals.md
 │   ├── roadmap.md
 │   └── security-and-governance.md
@@ -68,12 +85,14 @@ The architecture describes a managed agentic AI platform with:
 
 ## Recommended reading order
 
-1. [Architecture overview](docs/architecture/overview.md)
-2. [Security and governance model](docs/security-and-governance.md)
-3. [Memory, observability and evaluation](docs/memory-observability-evals.md)
-4. [Deployment patterns](docs/deployment-patterns.md)
-5. [Client appliance profiles](docs/client-appliance-profiles.md)
-6. [Roadmap](docs/roadmap.md)
+1. [Executive summary](docs/executive-summary.md) — short overview for directors and owners
+2. [Architecture diagrams](docs/diagrams/index.md) — the platform in pictures
+3. [Architecture overview](docs/architecture/overview.md)
+4. [Security and governance model](docs/security-and-governance.md)
+5. [Memory, observability and evaluation](docs/memory-observability-evals.md)
+6. [Deployment patterns](docs/deployment-patterns.md)
+7. [Client appliance profiles](docs/client-appliance-profiles.md)
+8. [Roadmap](docs/roadmap.md)
 
 ## Non-goals
 
