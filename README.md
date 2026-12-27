@@ -75,6 +75,8 @@ The architecture describes a managed agentic AI platform with:
 │   │   └── promptfoo-baseline.md
 │   ├── executive-summary.md
 │   ├── memory-observability-evals.md
+│   ├── observability/
+│   │   └── langfuse-litellm-blueprint.md
 │   ├── roadmap.md
 │   └── security-and-governance.md
 └── templates/
@@ -90,9 +92,10 @@ The architecture describes a managed agentic AI platform with:
 3. [Architecture overview](docs/architecture/overview.md)
 4. [Security and governance model](docs/security-and-governance.md)
 5. [Memory, observability and evaluation](docs/memory-observability-evals.md)
-6. [Deployment patterns](docs/deployment-patterns.md)
-7. [Client appliance profiles](docs/client-appliance-profiles.md)
-8. [Roadmap](docs/roadmap.md)
+6. [Langfuse and LiteLLM blueprint](docs/observability/langfuse-litellm-blueprint.md) — example configuration, not yet run
+7. [Deployment patterns](docs/deployment-patterns.md)
+8. [Client appliance profiles](docs/client-appliance-profiles.md)
+9. [Roadmap](docs/roadmap.md)
 
 ## Non-goals
 
