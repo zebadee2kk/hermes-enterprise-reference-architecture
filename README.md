@@ -65,10 +65,12 @@ The architecture describes a managed agentic AI platform with:
 │   │   └── vmware-blueprint.md
 │   ├── deployment-patterns.md
 │   ├── diagrams/
-│   │   ├── index.md              (all diagrams on one page)
+│   │   ├── index.md              (start here)
+│   │   ├── client-appliance-data-flow.md
 │   │   ├── data-flow.mmd
 │   │   ├── deployment-topology.mmd
 │   │   ├── governance-flow.mmd
+│   │   ├── memory-observability-eval-flow.md
 │   │   ├── security-boundaries.mmd
 │   │   └── system-architecture.mmd
 │   ├── evaluation/

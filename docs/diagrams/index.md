@@ -2,7 +2,7 @@
 
 This directory contains visual architecture diagrams for the Hermes Enterprise Reference Architecture. All diagrams are written in [Mermaid](https://mermaid.js.org/) format and render natively in GitHub Markdown.
 
-The diagrams show the target design. They do not describe a particular live installation, and each deployment must confirm that the controls shown are in place. Each `.mmd` file holds the same source as the diagram on this page; change both together.
+The diagrams show the target design. They do not describe a particular live installation, and each deployment must confirm that the controls shown are in place. For diagrams 1 to 5, each `.mmd` file holds the same source as the diagram on this page; change both together.
 
 ## Diagram index
 
@@ -13,6 +13,10 @@ The diagrams show the target design. They do not describe a particular live inst
 | 3 | Data Flow | [`data-flow.mmd`](data-flow.mmd) | End-to-end sequence of a user request through auth, model calls, tool execution, workflow triggers, and memory |
 | 4 | Security Boundaries | [`security-boundaries.mmd`](security-boundaries.mmd) | Trust zones — internet, DMZ, secure agent zone, data vault — and how traffic crosses boundaries |
 | 5 | Governance & Approval Flow | [`governance-flow.mmd`](governance-flow.mmd) | State machine of an agent run from idle through auth, policy check, approval gates, mutation, and memory writes |
+| 6 | Client Appliance Data Flow | [`client-appliance-data-flow.md`](client-appliance-data-flow.md) | Where an appliance sits on a client network, and the traffic rules |
+| 7 | Memory, Observability & Evaluation Flow | [`memory-observability-eval-flow.md`](memory-observability-eval-flow.md) | How memory writes, traces, and evaluation signals move, and how the trace ID is passed on |
+
+Diagrams 1 to 5 are shown below. Diagrams 6 and 7 are on their own pages.
 
 ---
 
